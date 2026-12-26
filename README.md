@@ -1,7 +1,5 @@
 ### Hi, Im Clark!!!
 
-🎓 Studied BS in Information Technology at West Visayas State University<br/>
-🧑🏻‍💻 Currently Learning Discrete Structures, about my the objectives as an IT professionals, and having a recall on programming on Java.<br/>
 
 
 ## 🌐 Socials:
